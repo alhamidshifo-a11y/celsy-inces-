@@ -1,0 +1,88 @@
+/* KHUSUS HP */
+@media (max-width: 768px) {
+
+  /* HEADER / NAVBAR */
+  .header {
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  .navbar {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .navbar a {
+    font-size: 16px;
+  }
+
+  /* HOME SECTION */
+  .home {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .home-content h1 {
+    font-size: 24px;
+  }
+
+  .home-content h3 {
+    font-size: 16px;
+  }
+
+  /* BUTTON */
+  .btn-group {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hire-btn,
+  .contact-btn {
+    width: 100%;
+  }
+
+  /* GAMBAR */
+  .home-img img {
+    width: 200px;
+    height: auto;
+    margin-top: 20px;
+  }
+
+  /* ABOUT */
+  .about {
+    flex-direction: column;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .about-img img {
+    width: 200px;
+    margin-bottom: 15px;
+  }
+
+  /* WORK / GALERI */
+  .work-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  /* CONTACT */
+  form {
+    flex-direction: column;
+  }
+
+  .left-inputs,
+  .right-message {
+    width: 100%;
+  }
+
+  /* FOOTER */
+  .footer-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+.home {
+  padding-top: 120px;
+}
